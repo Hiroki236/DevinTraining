@@ -1,0 +1,18 @@
+{
+  "name": "devin-training-todo",
+  "version": "1.0.0",
+  "description": "Todo application for Devin training",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd todo-app/backend && npm start",
+    "frontend": "cd todo-app/frontend && npm run dev",
+    "install-deps": "cd todo-app/backend && npm install && cd ../frontend && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "devDependencies": {},
+  "keywords": ["todo", "react", "nodejs", "express"],
+  "author": "Devin AI",
+  "license": "MIT"
+}
